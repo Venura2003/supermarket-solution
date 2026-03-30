@@ -28,3 +28,5 @@ products.json
 sale.json
 response.json
 check_employees_table.sql
+config.bat
+node_modules
